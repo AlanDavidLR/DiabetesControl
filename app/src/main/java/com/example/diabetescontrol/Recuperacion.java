@@ -87,7 +87,7 @@ public class Recuperacion extends AppCompatActivity {
     }
 
     private void enviarCorreo(String email, String subject, String message) {
-        final String username = "imssglucocontrol@hotmail.com"; // Tu dirección de correo electrónico de Microsoft
+        final String username = ""; // Tu dirección de correo electrónico de Microsoft
         final String password = "CAMBIAR_CONTRASENA"; // Tu contraseña
 
         Properties props = new Properties();
