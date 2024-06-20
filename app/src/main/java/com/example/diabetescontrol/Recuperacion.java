@@ -78,7 +78,7 @@ public class Recuperacion extends AppCompatActivity {
     }
 
     private void enviarCorreo(String email, String subject, String message) {
-        final String username = "imssglucocontrol@zohomail.com";
+        final String username = "";
         final String password = "CAMBIAR_CONTRASENA";
 
         Properties props = new Properties();
