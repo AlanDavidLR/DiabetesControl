@@ -13,3 +13,10 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Credenciales y datos: NUNCA subir
+/.idea
+glucocontrol.php/conexion.php
+glucocontrol.php/*.log
+*.sql
+!base_de_datos/esquema.sql
