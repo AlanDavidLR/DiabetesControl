@@ -20,6 +20,11 @@ Aplicación móvil **Android** para que una persona con **Diabetes Mellitus tipo
 | Servicio web | PHP (carpeta `glucocontrol.php/`) devolviendo JSON |
 | Base de datos | MySQL (esquema en `base_de_datos/esquema.sql`) |
 
+## Estado del proyecto
+
+- ✅ **Compila** con JDK 17 y Android SDK 34 (`./gradlew assembleDebug`, verificado en diciembre de 2026).
+- ⚠️ **El servidor de pruebas original ya no está en línea**, así que el APK tal cual no puede iniciar sesión. Para probarlo completo hay que levantar tu propio servicio web siguiendo los pasos de abajo (cualquier hosting gratuito con PHP y MySQL sirve).
+
 ## Cómo ejecutarlo
 
 1. **Base de datos:** crea una base MySQL e importa `base_de_datos/esquema.sql` (solo estructura, sin datos).
